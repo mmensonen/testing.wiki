@@ -4,6 +4,9 @@ Scripts for server management
 ## Table of Contents
 
 - Constants
+  - [Colors](Functions/README.md#color-constants)&nbsp;&nbsp;&nbsp;`#ffffff` testing
+
+    `#168046` testing
   - [Colors](Functions/README.md#color-constants)&nbsp;&nbsp;&nbsp;${\color{#ffffff}(}{\color{#168046}Constants\ for\ color\ codes\ in\ scripts}{\color{#ffffff})}$
   - [Bold Colors](Functions/README.md#bold-constants)&nbsp;&nbsp;&nbsp;${\color{#ffffff}(}{\color{#168046}Constants\ for\ bold\ color\ codes\ in\ scripts}{\color{#ffffff})}$
   - [Messages](Functions/README.md#message-constants)&nbsp;&nbsp;&nbsp;${\color{#ffffff}(}{\color{#168046}Constants\ for\ common\ messages\ used\ in\ scripts}{\color{#ffffff})}$
