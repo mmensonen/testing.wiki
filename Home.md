@@ -3,6 +3,11 @@ Scripts for server management
 
 ## Table of Contents
 
+[Colors](Functions/README.md#color-constants)&nbsp;&nbsp;&nbsp;${\color{#ffffff}(}{\color{#168046}Constants\ for\ color\ codes\ in\ scripts}{\color{#ffffff})}$
+
+- [Colors](Functions/README.md#color-constants)&nbsp;&nbsp;&nbsp;${\color{#ffffff}(}{\color{#168046}Constants\ for\ color\ codes\ in\ scripts}{\color{#ffffff})}$
+
+
 - Constants
   - [Colors](Functions/README.md#color-constants)&nbsp;&nbsp;&nbsp;`#ffffff` testing
 
